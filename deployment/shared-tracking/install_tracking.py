@@ -18,5 +18,5 @@ for p in sorted(source.rglob('*.html')):
  assert len([b for b in re.findall(r'<script\b[^>]*>.*?</script>',s,re.S|re.I)if 'GTM-NJPP38RN' in b])==1
  # Restore existing form declarations removed by Netlify's HTML processing.
  s=re.sub(r'<form\b[^>]*>',lambda m:m.group()[:-1]+' data-netlify="true">' if re.search(r'\bname=',m.group(),re.I) and re.search(r'\bmethod=[\"\x27]post',m.group(),re.I) and 'data-netlify' not in m.group()else m.group(),s,flags=re.I)
- target=out/p.relative_tosource;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(s);report.append('/'+str(p.relative_tosource))
+ target=out/p.relative_to(source);target.parent.mkdir(parents=True,exist_ok=True);target.write_text(s);report.append('/'+str(p.relative_to(source)))
 print('Installed shared tracking on',len(report),'HTML pages.')
