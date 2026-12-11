@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Young-Professional Coaching | IronMind Elite</title>
+<meta name="description" content="A note for parents of the Graduates & Young Professionals. The diploma prepares them academically. It does not prepare them mentally. Who I am, what I’m offering, and exactly what it costs.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ironmindelite.com/young-professionals/">
+<meta property="og:title" content="Young-Professional Coaching">
+<meta property="og:description" content="The diploma prepares them academically. It does not prepare them mentally.">
+<meta property="og:url" content="https://www.ironmindadvisors.com/nextsteps">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.ironmindadvisors.com/gift-not-returned-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/release-one/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/release-one/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/release-one/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --ground:#0a0f1a;
+    --panel:#131c29;
+    --panel-2:#18232f;
+    --raise:#1e2b3a;
+    --hair:#243444;
+    --hair-soft:#1b2735;
+    --ink:#e9eef5;
+    --ink-2:#b8c6d6;
+    --muted:#8698ac;
+    --faint:#63758a;
+    --steel:#3576b5;
+    --steel-lt:#6aa8e6;
+    --emerald:#10b981;
+    --emerald-lt:#4ade9f;
+    --amber:#f59e0b;
+    --amber-lt:#fbbf4c;
+    --iron:#c0392b;
+    --iron-lt:#e8695c;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--ground);color:var(--ink-2);
+    font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .col{max-width:66ch}
+  a{color:var(--steel-lt)}
+  strong{color:var(--ink);font-weight:600}
+
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+  .label{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);
+  }
+
+  /* ============================================================
+     SHARED SITE CHROME — nav + footer, matching /identityscore,
+     /athletes and the rest of the site. Tokens are namespaced so
+     they do not touch the page body's own palette above.
+     ============================================================ */
+  :root{
+    --bone:        #f4f1ec;
+    --bone-soft:   rgba(244,241,236,0.80);
+    --bone-mute:   rgba(244,241,236,0.64);
+    --bone-faint:  rgba(244,241,236,0.22);
+    --ox:          #1872b0;
+    --ember:       #3f95d4;
+    --rule:        rgba(244,241,236,0.10);
+    --ink-deep:    #15161a;
+  }
+  #site-nav a, footer.site-foot a { text-decoration: none; }
+  #site-nav .container, footer.site-foot .container { max-width: 1200px; margin: 0 auto; padding: 0 clamp(22px, 5vw, 56px); }
+
+  /* ============ NAV — light header (shared across every page) ============ */
+  #site-nav {
+    --nv-bg:          rgba(253,252,248,0.97);
+    --nv-solid:       #fdfcf8;
+    --nv-ink:         #15161a;
+    --nv-ink-mid:     rgba(21,22,26,0.72);
+    --nv-rule:        rgba(21,22,26,0.10);
+    --nv-accent:      #1872b0;
+    --nv-accent-deep: #0e4f7a;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--nv-bg);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--nv-rule);
+  }
+  #site-nav a { text-decoration: none; }
+  #site-nav .nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px clamp(22px, 5vw, 56px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+  }
+
+  /* --- brand lockup: mark + rule + wordmark, read as one object --- */
+  #site-nav .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--nv-ink);
+  }
+  #site-nav .nav-mark {
+    width: 104px; height: 44px;
+    flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #site-nav .nav-mark img {
+    width: 100%; height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.2s ease;
+  }
+  #site-nav .nav-brand:hover .nav-mark img { transform: scale(1.04); }
+  #site-nav .nav-rule {
+    width: 1px; height: 34px;
+    background: rgba(21,22,26,0.16);
+    flex-shrink: 0;
+  }
+  #site-nav .nav-word {
+    line-height: 1.05;
+    font-family: 'Inter', 'Archivo', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  #site-nav .nav-word .w1 {
+    display: block;
+    font-weight: 900; font-size: 17px;
+    letter-spacing: 0.14em;
+    color: var(--nv-ink);
+  }
+  #site-nav .nav-word .w2 {
+    display: block;
+    font-weight: 700; font-size: 10.5px;
+    letter-spacing: 0.34em;
+    color: var(--nv-accent);
+    margin-top: 3px;
+  }
+
+  /* --- links --- */
+  #site-nav .nav-links { display: flex; gap: 30px; align-items: center; }
+  #site-nav .nav-link {
+    position: relative;
+    color: var(--nv-ink-mid);
+    font-size: 13.5px; font-weight: 600;
+    letter-spacing: 0.01em;
+    padding: 6px 0;
+    transition: color 0.2s ease;
+  }
+  #site-nav .nav-link::after {
+    content: '';
+    position: absolute; left: 0; right: 0; bottom: 0;
+    height: 2px;
+    background: var(--nv-accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.22s ease;
+  }
+  #site-nav .nav-link:hover { color: var(--nv-ink); }
+  #site-nav .nav-link:hover::after,
+  #site-nav .nav-link.active::after { transform: scaleX(1); }
+  #site-nav .nav-link.active { color: var(--nv-ink); }
+
+  /* --- Transition Readiness Score pill: one button, three audiences behind it --- */
+  #site-nav .nav-score {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 9px 18px;
+    border: 1.5px solid var(--nv-accent);
+    border-radius: 999px;
+    color: var(--nv-accent);
+    font-size: 13px; font-weight: 700;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  }
+  #site-nav .nav-score svg { width: 11px; height: 11px; transition: transform 0.2s ease; }
+  #site-nav .nav-score:hover,
+  #site-nav .nav-score.active {
+    background: var(--nv-accent);
+    color: #fff;
+    box-shadow: 0 6px 16px -8px rgba(24,114,176,0.9);
+  }
+  #site-nav .nav-score:hover svg { transform: translateY(2px); }
+
+  #site-nav .nav-cta {
+    padding: 11px 22px;
+    background: var(--nv-accent);
+    color: #fff !important;
+    font-size: 13px; font-weight: 700;
+    letter-spacing: 0.02em;
+    transition: all 0.2s ease;
+  }
+  #site-nav .nav-cta:hover {
+    background: var(--nv-accent-deep);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px -10px rgba(14,79,122,0.9);
+  }
+
+  #site-nav .nav-back {
+    color: var(--nv-ink-mid);
+    font-size: 13px; font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+  }
+  #site-nav .nav-back:hover { color: var(--nv-accent); }
+
+  /* --- hamburger --- */
+  #site-nav .nav-toggle {
+    display: none;
+    flex-direction: column; justify-content: center; gap: 5px;
+    width: 44px; height: 44px;
+    padding: 0;
+    background: none; border: none;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  #site-nav .nav-toggle span {
+    display: block;
+    width: 24px; height: 2px;
+    margin: 0 auto;
+    background: var(--nv-ink);
+    transition: transform 0.25s ease, opacity 0.2s ease;
+  }
+  #site-nav .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  #site-nav .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  #site-nav .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* --- mobile panel --- */
+  #site-nav .mobile-menu {
+    display: none;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    flex-direction: column;
+    background: var(--nv-solid);
+    border-bottom: 1px solid var(--nv-rule);
+    box-shadow: 0 18px 30px -22px rgba(21,22,26,0.5);
+    padding: 8px clamp(18px, 5vw, 28px) 22px;
+  }
+  #site-nav .mobile-menu.open { display: flex; }
+  #site-nav .mobile-menu a.m-link {
+    color: var(--nv-ink-mid);
+    font-size: 16px; font-weight: 600;
+    letter-spacing: 0.01em;
+    padding: 15px 2px;
+    border-bottom: 1px solid var(--nv-rule);
+    transition: color 0.2s ease;
+  }
+  #site-nav .mobile-menu a.m-link:hover,
+  #site-nav .mobile-menu a.m-link:active { color: var(--nv-ink); }
+  #site-nav .mobile-menu a.m-score {
+    margin-top: 16px;
+    text-align: center;
+    padding: 15px;
+    border: 1.5px solid var(--nv-accent);
+    border-radius: 999px;
+    color: var(--nv-accent);
+    font-size: 14px; font-weight: 700;
+  }
+  #site-nav .mobile-menu a.m-cta {
+    margin-top: 10px;
+    text-align: center;
+    padding: 16px;
+    background: var(--nv-accent);
+    color: #fff;
+    font-size: 14px; font-weight: 700;
+    letter-spacing: 0.02em;
+    transition: background 0.2s ease;
+  }
+  #site-nav .mobile-menu a.m-cta:active { background: var(--nv-accent-deep); }
+
+  @media (max-width: 860px) {
+    #site-nav .nav-links { display: none; }
+    #site-nav .nav-toggle { display: flex; }
+  }
+  @media (max-width: 560px) {
+    #site-nav .nav-mark { width: 82px; height: 36px; }
+    #site-nav .nav-word .w1 { font-size: 15px; }
+    #site-nav .nav-word .w2 { font-size: 9px; letter-spacing: 0.28em; }
+  }
+
+
+  /* ---------- footer ---------- */
+  /* ---------- footer ---------- */
+  footer.site-foot { padding: 56px 0 40px; background: var(--ink-deep); color: var(--bone-mute); font-size: 13px; }
+  .foot-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .foot-brand-name { font-family: Archivo, sans-serif; font-size: 18px; font-weight: 800; color: var(--bone); letter-spacing: -0.01em; }
+  .foot-brand-name small { display: block; font-size: 10px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ox); margin-top: 4px; }
+  .foot-links { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+  .foot-links a { color: var(--bone-mute); font-size: 13px; font-weight: 600; }
+  .foot-links a:hover { color: var(--bone); }
+  .foot-social { display: flex; gap: 14px; align-items: center; }
+  .foot-social a {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px; color: var(--bone-mute);
+    border: 1px solid var(--rule); border-radius: 50%;
+    transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+  }
+  .foot-social a:hover { color: var(--bone); border-color: var(--ember); background: rgba(24,114,176,0.15); transform: translateY(-2px); }
+  .foot-social svg { width: 16px; height: 16px; fill: currentColor; display: block; }
+  .foot-bottom { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 11.5px; color: var(--bone-mute); text-align: center; letter-spacing: 0.04em; }
+
+
+  /* ============================================================
+     PAGE — /nextsteps · The Gift That Doesn't Get Returned
+     ============================================================ */
+  .btn:focus-visible{outline:2px solid var(--steel-lt);outline-offset:3px;border-radius:3px}
+
+  main{display:block}
+  section{padding:84px 0 0;scroll-margin-top:72px}
+
+  h1{
+    font-family:Archivo,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:800;
+    font-size:clamp(36px,5.6vw,62px);line-height:1.02;letter-spacing:-.03em;
+    color:var(--ink);margin:0;text-wrap:balance;
+  }
+  h2{
+    font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(25px,3.3vw,35px);
+    line-height:1.1;letter-spacing:-.025em;color:var(--ink);margin:14px 0 0;text-wrap:balance;
+  }
+  h3{font-family:Archivo,sans-serif;font-weight:700;letter-spacing:-.015em;color:var(--ink)}
+  p{margin:20px 0 0}
+
+  /* ------------------------------------------------------------
+     SPLIT — the page's spine. A heading rail on the left, the copy
+     column on the right, so full-width text never leaves a dead
+     margin on wide screens. Collapses to one column under 920px.
+     ------------------------------------------------------------ */
+  .split{display:grid;gap:20px;grid-template-columns:1fr}
+  @media(min-width:920px){
+    .split{grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:0 64px;align-items:start}
+  }
+  .split-head{margin:0}
+  .split-head h2,.split-head h3{margin:12px 0 0}
+  .split-head > .label{display:block}
+  .split-body > :first-child{margin-top:0}
+  .split-body p{max-width:60ch}
+
+  /* ---------- hero ---------- */
+  .hero{padding:76px 0 0}
+  .kicker{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 26px}
+  .kicker .label{color:var(--steel-lt)}
+  .kicker .sep{color:var(--hair)}
+  .hero-grid{display:grid;gap:34px;grid-template-columns:1fr}
+  @media(min-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 64px;align-items:start}}
+  .lede{font-size:18.5px;line-height:1.6;color:var(--ink-2);margin:0 0 0;max-width:52ch}
+  .lede + .lede{margin-top:22px}
+  .lede b{color:var(--ink);font-weight:600}
+  .hero-rule{margin:34px 0 0;height:3px;width:104px;background:var(--steel);border-radius:2px}
+
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 0;align-items:center}
+  .btn{
+    display:inline-block;padding:13px 26px;border-radius:6px;text-decoration:none;
+    font-family:Archivo,sans-serif;font-weight:700;font-size:14.5px;letter-spacing:.01em;
+    transition:background .15s ease,border-color .15s ease,color .15s ease;
+  }
+  .btn-primary{background:var(--steel);color:#fff;border:1px solid var(--steel)}
+  .btn-primary:hover{background:var(--steel-lt);border-color:var(--steel-lt);color:#0a0f1a}
+  .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--hair)}
+  .btn-ghost:hover{border-color:var(--steel);color:var(--steel-lt)}
+  .cta-note{font-size:13.5px;color:var(--faint);margin:16px 0 0}
+
+  /* ---------- story block with portrait ---------- */
+  .story{display:grid;gap:36px;margin:32px 0 0;grid-template-columns:1fr;align-items:start}
+  @media(min-width:900px){.story{grid-template-columns:minmax(0,1fr) 360px;gap:56px}}
+  .story-copy > p:first-child{margin-top:0}
+  .story-copy p{max-width:62ch}
+  .portrait{margin:0}
+  .portrait img{
+    display:block;width:100%;height:auto;border-radius:10px;
+    border:1px solid var(--hair-soft);background:var(--panel);
+  }
+  .portrait figcaption{
+    margin:14px 0 0;font-family:"IBM Plex Mono",monospace;font-size:11px;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--faint);line-height:1.7;
+  }
+  .portrait figcaption b{display:block;color:var(--ink-2);font-weight:500}
+
+  /* ---------- stat band ---------- */
+  .stats{
+    margin:64px 0 0;display:grid;gap:1px;background:var(--hair-soft);
+    border-block:1px solid var(--hair-soft);grid-template-columns:1fr 1fr;
+  }
+  @media(min-width:860px){.stats{grid-template-columns:repeat(5,1fr)}}
+  .stat{background:var(--ground);padding:26px 22px}
+  .stat .n{
+    font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(23px,2.6vw,29px);line-height:1;
+    letter-spacing:-.03em;color:var(--ink);display:block;
+  }
+  .stat p{
+    margin:12px 0 0;font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--faint);line-height:1.75;
+  }
+
+  /* ---------- pull quote ---------- */
+  .pull{margin:72px 0 0;padding:34px 0 34px 28px;border-left:3px solid var(--steel)}
+  .pull blockquote{
+    margin:0;font-family:Archivo,sans-serif;font-weight:700;
+    font-size:clamp(21px,3.1vw,30px);line-height:1.24;letter-spacing:-.02em;
+    color:var(--ink);max-width:30ch;text-wrap:balance;
+  }
+  .pull cite{
+    display:block;margin:20px 0 0;font-style:normal;
+    font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--muted);
+  }
+
+  /* ---------- boxed sections ---------- */
+  .box{
+    background:var(--panel);border:1px solid var(--hair-soft);
+    border-radius:10px;padding:40px 36px;
+  }
+  .box-quiet{background:var(--panel-2)}
+  .box-accent{
+    background:rgba(53,118,181,.10);border-color:rgba(53,118,181,.32);
+  }
+  @media(max-width:600px){.box{padding:26px 22px}}
+
+  /* ---------- price card ---------- */
+  .price{
+    margin:36px 0 0;background:var(--panel-2);border:1px solid var(--hair-soft);
+    border-top:3px solid var(--steel);border-radius:10px;
+    padding:32px 34px;display:flex;flex-wrap:wrap;gap:26px 40px;
+    justify-content:space-between;align-items:flex-end;
+  }
+  .price-main{display:flex;flex-wrap:wrap;align-items:baseline;gap:16px}
+  .price-fig{
+    font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(44px,7vw,64px);
+    line-height:1;letter-spacing:-.04em;color:var(--ink);font-variant-numeric:tabular-nums;
+  }
+  .price-for{
+    font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--muted);line-height:1.8;max-width:14ch;
+  }
+  .price-side{text-align:left}
+  @media(min-width:760px){.price-side{text-align:right}}
+  .price-side .sm{font-size:13.5px;color:var(--faint)}
+  .price-side .amt{
+    font-family:Archivo,sans-serif;font-weight:700;font-size:22px;
+    letter-spacing:-.02em;color:var(--steel-lt);margin:6px 0 0;
+  }
+  @media(max-width:600px){.price{padding:26px 22px}}
+
+  /* ---------- covered list ---------- */
+  .covers{list-style:none;margin:0;padding:0;display:grid;gap:0;grid-template-columns:1fr}
+  @media(min-width:820px){.covers{grid-template-columns:1fr 1fr;column-gap:52px}}
+  .covers li{
+    padding:18px 0;border-top:1px solid var(--hair-soft);
+    display:grid;grid-template-columns:9px 1fr;gap:16px;align-items:baseline;
+    font-size:15.5px;line-height:1.6;color:var(--ink-2);
+  }
+  .covers li::before{content:"";width:7px;height:7px;background:var(--steel);border-radius:2px;transform:translateY(-2px)}
+  .covers b{color:var(--ink);font-weight:600}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;gap:1px;margin:0;background:var(--hair-soft);
+    border:1px solid var(--hair-soft);border-radius:8px;overflow:hidden;grid-template-columns:1fr}
+  @media(min-width:700px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1000px){.steps{grid-template-columns:repeat(4,1fr)}}
+  .step{background:var(--panel);padding:24px 22px}
+  .step .label{display:block;color:var(--steel-lt);margin:0 0 12px}
+  .step h3{font-size:17px;margin:0 0 8px}
+  .step p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.58}
+
+  /* ---------- block spacing inside a section ---------- */
+  .stack{margin:56px 0 0}
+  /* full-column block: label above, grid spans the whole column */
+  .block > .label{display:block;margin:0 0 20px;color:var(--steel-lt)}
+  .stack-sm{margin:36px 0 0}
+
+  /* ---------- fit criteria (referrals) ---------- */
+  .fit{display:grid;gap:1px;margin:32px 0 0;background:var(--hair-soft);
+    border:1px solid var(--hair-soft);border-radius:8px;overflow:hidden;grid-template-columns:1fr}
+  @media(min-width:760px){.fit{grid-template-columns:repeat(3,1fr)}}
+  .fit-item{background:var(--panel-2);padding:22px 22px}
+  .fit-item h3{font-size:16.5px;margin:0 0 8px}
+  .fit-item p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.58}
+
+  .note{margin:0;font-size:15px;color:var(--muted);line-height:1.64;max-width:60ch}
+  .note b{color:var(--ink-2);font-weight:600}
+
+  /* ---------- final CTA ---------- */
+  .final{
+    margin:88px 0 96px;background:var(--panel);border:1px solid var(--hair-soft);
+    border-left:3px solid var(--steel);border-radius:10px;padding:44px 38px;
+  }
+  .contact{
+    display:grid;gap:24px 32px;margin:36px 0 0;padding:28px 0 0;
+    border-top:1px solid var(--hair-soft);grid-template-columns:1fr;
+  }
+  @media(min-width:640px){.contact{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:960px){.contact{grid-template-columns:repeat(4,1fr)}}
+  .contact .label{display:block;margin:0 0 8px}
+  .contact a,.contact span{
+    display:inline-block;padding:5px 0;
+    font-family:Archivo,sans-serif;font-weight:700;font-size:15px;
+    color:var(--ink);text-decoration:none;letter-spacing:-.01em;
+  }
+  .contact a:hover{color:var(--steel-lt)}
+  .byline{
+    margin:30px 0 0;padding:20px 0 0;border-top:1px solid var(--hair-soft);
+    font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--faint);line-height:1.9;
+  }
+  @media(max-width:600px){.final{padding:30px 22px}}
+
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+</style>
+<style>.r1-header{background:#10151e;color:#fff;position:relative;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px max(5%,20px);border-bottom:1px solid #343b4b}.r1-header a{color:#fff;text-decoration:none;font:600 14px/1.5 Inter,Arial,sans-serif}.r1-header .r1-brand{font-size:20px;letter-spacing:2px;white-space:nowrap}.r1-brand span{color:#90adff}.r1-header nav{display:flex;gap:20px;flex-wrap:wrap;justify-content:flex-end}.r1-footer{background:#10151e;color:#dce4f4;padding:36px 6%;font:14px/1.7 Inter,Arial,sans-serif}.r1-footer a{color:#a8c3ff;margin-right:18px}.r1-footer p{color:#dce4f4;margin:10px 0}.r1-header+main{min-height:70vh}@media(max-width:760px){.r1-header{display:block}.r1-header nav{justify-content:flex-start;gap:12px 18px;margin-top:18px}.r1-header nav a{font-size:13px}}:target{scroll-margin-top:20px}</style><link rel="stylesheet" href="/assets/site-header-v1.css"><script src="/assets/site-header-v1.js" defer></script></head>
+<body>
+
+<header id="ime-site-header"><a class="ime-logo" href="/" aria-label="IronMind Elite home"><img src="/ironmind-elite-logo.jpeg" alt="IronMind Elite" width="200" height="110"></a><nav class="ime-nav" aria-label="Main navigation"><details class="ime-about"><summary>About <span class="ime-chevron" aria-hidden="true">▾</span></summary><div class="ime-about-links"><a href="/#kenny" aria-label="Meet Kenny">Meet Kenny</a><a href="/speaking/" aria-label="Speaking Engagements">Speaking Engagements</a><a href="/certification/" aria-label="Trainer Certification">Trainer Certification</a></div></details><a class="ime-login" href="/login/">Log In</a></nav></header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="label">A note for parents</span>
+      <span class="sep">/</span>
+      <span class="label">IronMind for Young Professionals</span>
+      <span class="sep">/</span>
+      <span class="label">Graduates & Young Professionals</span>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <h1>Young-Professional Coaching</h1>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="tel:+14048311961">Call Kenny directly &rarr;</a>
+          <a class="btn btn-ghost" href="/assets/release-one/the-gift-that-doesnt-get-returned.pdf" download>Download the letter (PDF)</a>
+        </div>
+        <p class="cta-note">The first conversation is a conversation, not a pitch.</p>
+      </div>
+      <div>
+        <p class="lede">
+          You&rsquo;ve spent eighteen years preparing your child for this moment &mdash; the tuition, the
+          early mornings, the practices and applications and hard conversations. Here is what nobody tells
+          you: <b>the diploma prepares them academically. It does not prepare them mentally.</b>
+        </p>
+        <p class="lede">
+          Your son or daughter is about to walk into a room where the rules were never explained to them.
+          This program explains the rules. What follows is who I am, what I&rsquo;m offering, and exactly
+          what it costs.
+        </p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 01 — WHY I BUILT THIS ============ -->
+<section id="why">
+  <div class="wrap">
+    <span class="label">01 &mdash; Why I built this</span>
+    <h2 style="max-width:26ch">I looked unstoppable. I was falling apart.</h2>
+
+    <div class="story">
+      <div class="story-copy">
+        <p>
+          I graduated from The Citadel in 1997 and walked straight into cybersecurity during one of the
+          most explosive stretches in tech history. By 24, I was a millionaire. For the next 27 years I
+          chased the next promotion, the next quota, and every other external marker corporate America
+          hands you as proof that you matter.
+        </p>
+        <p>
+          The higher I climbed, the less I recognized myself. I got very good at wearing what I now call
+          the Superman cape &mdash; composed, capable, crushing it in every meeting, while privately
+          dealing with depression, burnout, and a body that was breaking down. I believed asking for help
+          was the one thing a leader could never do. Eventually the pressure caught up with me and I lost
+          nearly everything.
+        </p>
+        <p>
+          What I found underneath the burnout was the real problem: <strong>I had lost my identity.</strong>
+          Rebuilding took what Ironman racing takes &mdash; a plan, daily reps, and people who wouldn&rsquo;t
+          let me quit. I have competed in endurance sports and survived Stage 3 prostate cancer. I
+          earned my MBA from The Citadel&rsquo;s Baker School of Business, and I&rsquo;m completing my
+          Master&rsquo;s in Clinical Mental Health Counseling at Liberty University &mdash; because I wanted
+          real clinical training behind the lived experience before I ever coached anyone through theirs.
+        </p>
+      </div>
+
+      <figure class="portrait">
+        <picture>
+          <source type="image/avif" srcset="/assets/release-one/kenny-meet-700w.avif 700w, /assets/release-one/kenny-meet.avif 1400w" sizes="(min-width:900px) 360px, 100vw">
+          <source type="image/webp" srcset="/assets/release-one/kenny-meet-700w.webp 700w, /assets/release-one/kenny-meet.webp 1400w" sizes="(min-width:900px) 360px, 100vw">
+          <img src="/assets/release-one/kenny-meet-700w.jpg" srcset="/assets/release-one/kenny-meet-700w.jpg 700w, /assets/release-one/kenny-meet.jpg 1400w" sizes="(min-width:900px) 360px, 100vw" alt="Kenny Stoddart, founder and CEO of IronMind Elite" width="700" height="980" loading="lazy" decoding="async">
+        </picture>
+        <figcaption><b>Kenny Stoddart</b> Founder &amp; CEO</figcaption>
+      </figure>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span class="n">10×</span><p>Ironman<br>finisher</p></div>
+      <div class="stat"><span class="n">27 yrs</span><p>Executive<br>leadership</p></div>
+      <div class="stat"><span class="n">Stage 3</span><p>Cancer<br>survivor</p></div>
+      <div class="stat"><span class="n">M.A. in progress</span><p>Clinical mental health<br>counseling &middot; In progress · Spring 2027</p></div>
+      <div class="stat"><span class="n">Citadel</span><p>BSBA &rsquo;97<br>MBA &rsquo;24</p></div>
+    </div>
+
+    <div class="pull">
+      <blockquote>&ldquo;I&rsquo;m trying to reach your son or daughter 25 years earlier than anyone reached me.&rdquo;</blockquote>
+      <cite>Kenny Stoddart &middot; Top 100 Most Influential Entrepreneurs, 2025</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 — THE GAP ============ -->
+<section id="gap" style="padding-top:0">
+  <div class="wrap">
+    <div class="box">
+      <div class="split">
+        <div class="split-head">
+          <span class="label" style="color:var(--steel-lt)">02 &mdash; The gap I&rsquo;m filling</span>
+          <h2>The transition out of college is the most under-supported moment in a person&rsquo;s life.</h2>
+        </div>
+        <div class="split-body">
+          <p>
+            They go from a structure that tells them exactly what to do &mdash; schedule, team, coach,
+            syllabus, scoreboard &mdash; to an environment with none of it, where standards are invisible,
+            feedback is rare, and everyone appears to have it handled. That gap is where imposter syndrome,
+            anxiety, isolation, and quiet burnout take root. Not at 45. At 23.
+          </p>
+          <p>
+            I built IronMind for high performers who look fine on the outside and are privately struggling.
+            That describes a lot of executives. It also describes a lot of 22-year-olds who would never say
+            it out loud &mdash; including, quite possibly, yours.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 — THE INVESTMENT ============ -->
+<section id="investment">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-head">
+        <span class="label">03 &mdash; The investment</span>
+        <h2>What it costs, and why it costs that.</h2>
+      </div>
+      <div class="split-body">
+        <p>
+          I went through more versions of this number than I can count. Let me be straight with you:
+          <strong>this is not a financial move for me. I don&rsquo;t do this for the money.</strong> But
+          without commitment, nothing works &mdash; not training, not coaching, not mentorship. The number
+          exists to create commitment, not revenue.
+        </p>
+        <p>
+          And at this stage, that first commitment almost has to come from you. Most young professionals
+          stepping out of school simply can&rsquo;t fund something like this themselves. That&rsquo;s not a
+          knock on them; it&rsquo;s just where they are. So the parent goes first. That is the whole reason
+          this is framed as a gift.
+        </p>
+      </div>
+    </div>
+
+    <div class="price">
+      <div class="price-main">
+        <span class="price-fig">$2,500</span>
+        <span class="price-for">Three months of concierge coaching</span>
+      </div>
+      <div class="price-side">
+        <p class="sm" style="margin:0">Optional thereafter</p>
+        <p class="amt" style="margin:6px 0 0">$250 / month</p>
+        <p class="sm" style="margin:4px 0 0">Community membership</p>
+      </div>
+    </div>
+
+    <div class="stack block">
+      <span class="label" style="color:var(--steel-lt)">What the $2,500 covers</span>
+      <ul class="covers">
+          <li><span><b>My network.</b> Real introductions and access &mdash; the thing young professionals need most and get least.</span></li>
+          <li><span><b>My time.</b> Direct, concierge-level coaching from me. Not a course, not a portal, not a chatbot with my face on it.</span></li>
+          <li><span><b>My guidance.</b> Straight answers on what actually derails careers &mdash; including the answers they don&rsquo;t want to hear.</span></li>
+          <li><span><b>The community.</b> A peer group of other young professionals doing the same hard work at the same time.</span></li>
+          <li><span><b>Friday mornings, on the record.</b> Every week, whatever they bring me.</span></li>
+          <li><span><b>The five pillars.</b> Discipline, resilience, consistency, accountability, and community &mdash; built in the arena, not a textbook.</span></li>
+        </ul>
+    </div>
+
+    <div class="split stack">
+      <div class="split-head">
+        <span class="label" style="color:var(--steel-lt)">After three months</span>
+      </div>
+      <div class="split-body">
+        <p>
+          We&rsquo;ll both know by then. Three months is long enough to see whether the commitment is real.
+          If it is, there&rsquo;s an optional <strong>$250/month community membership</strong> to stay
+          connected to the network and keep access to the program. If it isn&rsquo;t, we shake hands and
+          part well. <strong>I am not interested in quietly billing families forever.</strong> That is not
+          what this is.
+        </p>
+      </div>
+    </div>
+
+    <div class="stack block">
+      <span class="label" style="color:var(--steel-lt)">What happens after you say yes</span>
+      <div class="steps">
+          <div class="step">
+            <span class="label">Step 01</span>
+            <h3>We talk first</h3>
+            <p>A call with you, then a call with them. No money changes hands until I&rsquo;m confident this is a fit for your young professional.</p>
+          </div>
+          <div class="step">
+            <span class="label">Step 02</span>
+            <h3>The honest baseline</h3>
+            <p>Self-esteem, wellness, fitness. I ask hard questions on purpose. This is where we find out what we&rsquo;re actually building on.</p>
+          </div>
+          <div class="step">
+            <span class="label">Step 03</span>
+            <h3>The plan</h3>
+            <p>A 90-day roadmap built around where they are and where they&rsquo;re headed &mdash; not a generic curriculum.</p>
+          </div>
+          <div class="step">
+            <span class="label">Step 04</span>
+            <h3>The reps</h3>
+            <p>Weekly coaching, Friday mornings on the record, network introductions, and a peer group that keeps them honest.</p>
+    </div>
+      </div>
+    </div>
+
+    <div class="split stack">
+      <div class="split-head">
+        <span class="label" style="color:var(--steel-lt)">Parent to parent</span>
+      </div>
+      <div class="split-body">
+        <p class="note">
+          I will hold your son or daughter to a high standard, and I will not co-sign excuses. If they bring
+          me complaints disconnected from growth, I&rsquo;ll redirect them. That is not a lack of care
+          &mdash; <b>it is the opposite, and it is the whole reason this works.</b>
+        </p>
+      </div>
+    </div>
+
+    <div class="box box-accent stack">
+      <div class="split">
+        <div class="split-head">
+          <h3 style="font-size:21px;margin:0">The investment is fully refundable.</h3>
+        </div>
+        <div class="split-body">
+          <p style="color:var(--ink-2)">
+            If you call me at any point and say, &ldquo;Kenny, we want a different path&rdquo; &mdash; here
+            comes your money. No argument, no retention pitch, no hard feelings. I mean that literally. I
+            have to put a price on this because it costs money to deliver and I&rsquo;m running a business.
+            But I don&rsquo;t want the number to be the reason a young person who needs this doesn&rsquo;t
+            get it. If it&rsquo;s the obstacle, call me. We&rsquo;ll talk.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 — HOW THIS GROWS ============ -->
+<section id="referrals">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-head">
+        <span class="label">04 &mdash; How this grows</span>
+        <h2>The only marketing I do is you.</h2>
+      </div>
+      <div class="split-body">
+        <p>
+          I run this deliberately lean. No ad budget, no funnel, no sales team &mdash; which is exactly why
+          the number is what it is, and why I can hand every dollar back without blinking. What I spend
+          instead is time, and there is a fixed amount of it. So this grows one way: someone in the program
+          tells someone who belongs in it.
+        </p>
+        <p>
+          I want to be careful with that word, though. <strong>A referral is not &ldquo;anyone who can
+          afford it.&rdquo;</strong> I am not trying to fill seats, and the ability to pay has never been
+          the qualifier &mdash; if it were, I would have built something far easier to sell. The wrong
+          person in the room costs the right ones something real: the honesty drops, the standard slips,
+          and what should be a proving ground turns into a networking group.
+        </p>
+        <p>
+          What I&rsquo;m building is a community of ambitious young professionals who push each other
+          &mdash; people who are serious about the work and about each other. That only holds if the people
+          in it were vouched for by someone who understood what it was.
+        </p>
+      </div>
+    </div>
+
+    <div class="stack block">
+      <span class="label" style="color:var(--steel-lt)">Who I&rsquo;m looking for</span>
+      <div class="fit">
+          <div class="fit-item">
+            <h3>Ambitious</h3>
+            <p>Genuinely wants more from their life and career than what is being handed to them.</p>
+          </div>
+          <div class="fit-item">
+            <h3>Coachable</h3>
+            <p>Can hear the answer they didn&rsquo;t want and do something with it instead of defending against it.</p>
+          </div>
+          <div class="fit-item">
+            <h3>Quietly struggling</h3>
+            <p>Looks fine on the outside. Would never say out loud that the transition is harder than expected.</p>
+    </div>
+      </div>
+    </div>
+
+    <div class="split stack">
+      <div class="split-head">
+        <span class="label" style="color:var(--steel-lt)">If you know someone</span>
+      </div>
+      <div class="split-body">
+        <p class="note">
+          If your son or daughter gets what I hope they get from this, and you find yourself thinking of
+          another family in the same spot &mdash; that is the introduction I would be grateful for.
+          <b>One name you would personally vouch for is worth more to me than a hundred inquiries.</b>
+          Send them my number, or send me theirs. I&rsquo;ll take it from there.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="final">
+      <div class="split">
+        <div class="split-head">
+          <span class="label" style="color:var(--steel-lt)">Let&rsquo;s talk</span>
+          <h2>Your child doesn&rsquo;t have to figure this out the way I did.</h2>
+        </div>
+        <div class="split-body">
+          <p>
+            The first conversation is a conversation, not a pitch. Call me directly &mdash; I&rsquo;d rather
+            answer your questions myself than have you decide from a piece of paper.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="tel:+14048311961">Call 404-831-1961 &rarr;</a>
+            <a class="btn btn-ghost" href="/assets/release-one/the-gift-that-doesnt-get-returned.pdf" download>Download the letter (PDF)</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact">
+        <div>
+          <span class="label">Email</span>
+          <a href="mailto:kenny@ironmindadvisors.com">kenny@ironmindadvisors.com</a>
+        </div>
+        <div>
+          <span class="label">Phone</span>
+          <a href="tel:+14048311961">404-831-1961</a>
+        </div>
+        <div>
+          <span class="label">Web</span>
+          <a href="/">ironmindelite.com</a>
+        </div>
+        <div>
+          <span class="label">Based in</span>
+          <span>Jacksonville Beach, FL</span>
+        </div>
+      </div>
+
+      <p class="byline">
+        &mdash; Kenny Stoddart &middot; Founder &amp; CEO, IronMind Elite &middot; Jon Gordon Certified Trainer &middot; Creator of the Identity Gain OS&trade;
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="r1-footer"><p><strong>IronMind Elite</strong> · Coaching, mental strength and performance with Kenny Stoddart.</p><p><a href="/speaking/">Speaking</a><a href="/executive-coaching/">Executive Coaching</a><a href="/young-professionals/">Young Professionals</a><a href="/parents">For Parents</a><a href="/contact/">Contact</a></p><p>IronMind Elite is an IronMind Advisors company. <a href="https://www.ironmindadvisors.com/about">About the parent company</a></p><p><a href="https://www.ironmindadvisors.com/privacy">Privacy</a><a href="https://www.ironmindadvisors.com/terms">Terms</a>© 2026 IronMind Elite.</p></footer>
+
+<script>
+  (function () {
+    const toggle = document.getElementById('navToggle');
+    const menu = document.getElementById('mobileMenu');
+    if (!toggle || !menu) return;
+    function setOpen(open) {
+      menu.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    toggle.addEventListener('click', () => setOpen(!menu.classList.contains('open')));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 800) setOpen(false); });
+  })();
+</script>
+
+<!-- Tracking tag. Privacy policy: https://tag.brandcdn.com/privacy -->
+<script type="text/javascript" src="https://tag.brandcdn.com/autoscript/ironmindadvisors_vgxsuk0wntzwwgm9/IronMind_Advisors.js"></script></body>
+</html>

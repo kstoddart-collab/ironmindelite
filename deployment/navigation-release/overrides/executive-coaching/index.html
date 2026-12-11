@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fees — IronMind Elite for Executives | IronMind Elite</title>
+<meta name="description" content="IronMind Elite for Executives is a $75,000 annual retainer: full-time, direct access to Kenny Stoddart for one executive, one year. Roster is full — join the waiting list.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ironmindelite.com/executive-coaching/">
+<meta property="og:title" content="Fees — IronMind Elite for Executives">
+<meta property="og:description" content="One engagement. One fee. $75,000 annual retainer. Roster currently full — join the waiting list.">
+<meta property="og:url" content="https://www.ironmindadvisors.com/fees">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/release-one/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/release-one/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/release-one/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --ground:#0a0f1a;
+    --panel:#131c29;
+    --panel-2:#18232f;
+    --raise:#1e2b3a;
+    --hair:#243444;
+    --hair-soft:#1b2735;
+    --ink:#e9eef5;
+    --ink-2:#b8c6d6;
+    --muted:#8698ac;
+    --faint:#63758a;
+    --steel:#3576b5;
+    --steel-lt:#6aa8e6;
+    --emerald:#10b981;
+    --emerald-lt:#4ade9f;
+    --amber:#f59e0b;
+    --amber-lt:#fbbf4c;
+    --iron:#c0392b;
+    --iron-lt:#e8695c;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--ground);color:var(--ink-2);
+    font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .col{max-width:66ch}
+  a{color:var(--steel-lt)}
+  strong{color:var(--ink);font-weight:600}
+
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+  .label{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);
+  }
+
+  /* ============================================================
+     SHARED SITE CHROME — nav + footer, matching /identityscore,
+     /athletes and the rest of the site. Tokens are namespaced so
+     they do not touch the page body's own palette above.
+     ============================================================ */
+  :root{
+    --bone:        #f4f1ec;
+    --bone-soft:   rgba(244,241,236,0.80);
+    --bone-mute:   rgba(244,241,236,0.64);
+    --bone-faint:  rgba(244,241,236,0.22);
+    --ox:          #1872b0;
+    --ember:       #3f95d4;
+    --rule:        rgba(244,241,236,0.10);
+    --ink-deep:    #15161a;
+  }
+  #site-nav a, footer.site-foot a { text-decoration: none; }
+  #site-nav .container, footer.site-foot .container { max-width: 1200px; margin: 0 auto; padding: 0 clamp(22px, 5vw, 56px); }
+
+  /* ============ NAV — light header (shared across every page) ============ */
+  #site-nav {
+    --nv-bg:          rgba(253,252,248,0.97);
+    --nv-solid:       #fdfcf8;
+    --nv-ink:         #15161a;
+    --nv-ink-mid:     rgba(21,22,26,0.72);
+    --nv-rule:        rgba(21,22,26,0.10);
+    --nv-accent:      #1872b0;
+    --nv-accent-deep: #0e4f7a;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--nv-bg);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--nv-rule);
+  }
+  #site-nav a { text-decoration: none; }
+  #site-nav .nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px clamp(22px, 5vw, 56px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+  }
+
+  /* --- brand lockup: mark + rule + wordmark, read as one object --- */
+  #site-nav .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--nv-ink);
+  }
+  #site-nav .nav-mark {
+    width: 104px; height: 44px;
+    flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #site-nav .nav-mark img {
+    width: 100%; height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.2s ease;
+  }
+  #site-nav .nav-brand:hover .nav-mark img { transform: scale(1.04); }
+  #site-nav .nav-rule {
+    width: 1px; height: 34px;
+    background: rgba(21,22,26,0.16);
+    flex-shrink: 0;
+  }
+  #site-nav .nav-word {
+    line-height: 1.05;
+    font-family: 'Inter', 'Archivo', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  #site-nav .nav-word .w1 {
+    display: block;
+    font-weight: 900; font-size: 17px;
+    letter-spacing: 0.14em;
+    color: var(--nv-ink);
+  }
+  #site-nav .nav-word .w2 {
+    display: block;
+    font-weight: 700; font-size: 10.5px;
+    letter-spacing: 0.34em;
+    color: var(--nv-accent);
+    margin-top: 3px;
+  }
+
+  /* --- links --- */
+  #site-nav .nav-links { display: flex; gap: 30px; align-items: center; }
+  #site-nav .nav-link {
+    position: relative;
+    color: var(--nv-ink-mid);
+    font-size: 13.5px; font-weight: 600;
+    letter-spacing: 0.01em;
+    padding: 6px 0;
+    transition: color 0.2s ease;
+  }
+  #site-nav .nav-link::after {
+    content: '';
+    position: absolute; left: 0; right: 0; bottom: 0;
+    height: 2px;
+    background: var(--nv-accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.22s ease;
+  }
+  #site-nav .nav-link:hover { color: var(--nv-ink); }
+  #site-nav .nav-link:hover::after,
+  #site-nav .nav-link.active::after { transform: scaleX(1); }
+  #site-nav .nav-link.active { color: var(--nv-ink); }
+
+  /* --- Transition Readiness Score pill: one button, three audiences behind it --- */
+  #site-nav .nav-score {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 9px 18px;
+    border: 1.5px solid var(--nv-accent);
+    border-radius: 999px;
+    color: var(--nv-accent);
+    font-size: 13px; font-weight: 700;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  }
+  #site-nav .nav-score svg { width: 11px; height: 11px; transition: transform 0.2s ease; }
+  #site-nav .nav-score:hover,
+  #site-nav .nav-score.active {
+    background: var(--nv-accent);
+    color: #fff;
+    box-shadow: 0 6px 16px -8px rgba(24,114,176,0.9);
+  }
+  #site-nav .nav-score:hover svg { transform: translateY(2px); }
+
+  #site-nav .nav-cta {
+    padding: 11px 22px;
+    background: var(--nv-accent);
+    color: #fff !important;
+    font-size: 13px; font-weight: 700;
+    letter-spacing: 0.02em;
+    transition: all 0.2s ease;
+  }
+  #site-nav .nav-cta:hover {
+    background: var(--nv-accent-deep);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px -10px rgba(14,79,122,0.9);
+  }
+
+  #site-nav .nav-back {
+    color: var(--nv-ink-mid);
+    font-size: 13px; font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+  }
+  #site-nav .nav-back:hover { color: var(--nv-accent); }
+
+  /* --- hamburger --- */
+  #site-nav .nav-toggle {
+    display: none;
+    flex-direction: column; justify-content: center; gap: 5px;
+    width: 44px; height: 44px;
+    padding: 0;
+    background: none; border: none;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  #site-nav .nav-toggle span {
+    display: block;
+    width: 24px; height: 2px;
+    margin: 0 auto;
+    background: var(--nv-ink);
+    transition: transform 0.25s ease, opacity 0.2s ease;
+  }
+  #site-nav .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  #site-nav .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  #site-nav .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* --- mobile panel --- */
+  #site-nav .mobile-menu {
+    display: none;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    flex-direction: column;
+    background: var(--nv-solid);
+    border-bottom: 1px solid var(--nv-rule);
+    box-shadow: 0 18px 30px -22px rgba(21,22,26,0.5);
+    padding: 8px clamp(18px, 5vw, 28px) 22px;
+  }
+  #site-nav .mobile-menu.open { display: flex; }
+  #site-nav .mobile-menu a.m-link {
+    color: var(--nv-ink-mid);
+    font-size: 16px; font-weight: 600;
+    letter-spacing: 0.01em;
+    padding: 15px 2px;
+    border-bottom: 1px solid var(--nv-rule);
+    transition: color 0.2s ease;
+  }
+  #site-nav .mobile-menu a.m-link:hover,
+  #site-nav .mobile-menu a.m-link:active { color: var(--nv-ink); }
+  #site-nav .mobile-menu a.m-score {
+    margin-top: 16px;
+    text-align: center;
+    padding: 15px;
+    border: 1.5px solid var(--nv-accent);
+    border-radius: 999px;
+    color: var(--nv-accent);
+    font-size: 14px; font-weight: 700;
+  }
+  #site-nav .mobile-menu a.m-cta {
+    margin-top: 10px;
+    text-align: center;
+    padding: 16px;
+    background: var(--nv-accent);
+    color: #fff;
+    font-size: 14px; font-weight: 700;
+    letter-spacing: 0.02em;
+    transition: background 0.2s ease;
+  }
+  #site-nav .mobile-menu a.m-cta:active { background: var(--nv-accent-deep); }
+
+  @media (max-width: 860px) {
+    #site-nav .nav-links { display: none; }
+    #site-nav .nav-toggle { display: flex; }
+  }
+  @media (max-width: 560px) {
+    #site-nav .nav-mark { width: 82px; height: 36px; }
+    #site-nav .nav-word .w1 { font-size: 15px; }
+    #site-nav .nav-word .w2 { font-size: 9px; letter-spacing: 0.28em; }
+  }
+
+
+  /* ---------- footer ---------- */
+  /* ---------- footer ---------- */
+  footer.site-foot { padding: 56px 0 40px; background: var(--ink-deep); color: var(--bone-mute); font-size: 13px; }
+  .foot-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .foot-brand-name { font-family: Archivo, sans-serif; font-size: 18px; font-weight: 800; color: var(--bone); letter-spacing: -0.01em; }
+  .foot-brand-name small { display: block; font-size: 10px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ox); margin-top: 4px; }
+  .foot-links { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+  .foot-links a { color: var(--bone-mute); font-size: 13px; font-weight: 600; }
+  .foot-links a:hover { color: var(--bone); }
+  .foot-social { display: flex; gap: 14px; align-items: center; }
+  .foot-social a {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px; color: var(--bone-mute);
+    border: 1px solid var(--rule); border-radius: 50%;
+    transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+  }
+  .foot-social a:hover { color: var(--bone); border-color: var(--ember); background: rgba(24,114,176,0.15); transform: translateY(-2px); }
+  .foot-social svg { width: 16px; height: 16px; fill: currentColor; display: block; }
+  .foot-bottom { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 11.5px; color: var(--bone-mute); text-align: center; letter-spacing: 0.04em; }
+
+
+  /* ============================================================
+     PAGE — /nextsteps · The Gift That Doesn't Get Returned
+     ============================================================ */
+  .btn:focus-visible{outline:2px solid var(--steel-lt);outline-offset:3px;border-radius:3px}
+
+  main{display:block}
+  section{padding:84px 0 0;scroll-margin-top:72px}
+
+  h1{
+    font-family:Archivo,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:800;
+    font-size:clamp(36px,5.6vw,62px);line-height:1.02;letter-spacing:-.03em;
+    color:var(--ink);margin:0;text-wrap:balance;
+  }
+  h2{
+    font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(25px,3.3vw,35px);
+    line-height:1.1;letter-spacing:-.025em;color:var(--ink);margin:14px 0 0;text-wrap:balance;
+  }
+  h3{font-family:Archivo,sans-serif;font-weight:700;letter-spacing:-.015em;color:var(--ink)}
+  p{margin:20px 0 0}
+
+  /* ------------------------------------------------------------
+     SPLIT — the page's spine. A heading rail on the left, the copy
+     column on the right, so full-width text never leaves a dead
+     margin on wide screens. Collapses to one column under 920px.
+     ------------------------------------------------------------ */
+  .split{display:grid;gap:20px;grid-template-columns:1fr}
+  @media(min-width:920px){
+    .split{grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:0 64px;align-items:start}
+  }
+  .split-head{margin:0}
+  .split-head h2,.split-head h3{margin:12px 0 0}
+  .split-head > .label{display:block}
+  .split-body > :first-child{margin-top:0}
+  .split-body p{max-width:60ch}
+
+  /* ---------- hero ---------- */
+  .hero{padding:76px 0 0}
+  .kicker{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 26px}
+  .kicker .label{color:var(--steel-lt)}
+  .kicker .sep{color:var(--hair)}
+  .hero-grid{display:grid;gap:34px;grid-template-columns:1fr}
+  @media(min-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 64px;align-items:start}}
+  .lede{font-size:18.5px;line-height:1.6;color:var(--ink-2);margin:0 0 0;max-width:52ch}
+  .lede + .lede{margin-top:22px}
+  .lede b{color:var(--ink);font-weight:600}
+  .hero-rule{margin:34px 0 0;height:3px;width:104px;background:var(--steel);border-radius:2px}
+
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 0;align-items:center}
+  .btn{
+    display:inline-block;padding:13px 26px;border-radius:6px;text-decoration:none;
+    font-family:Archivo,sans-serif;font-weight:700;font-size:14.5px;letter-spacing:.01em;
+    transition:background .15s ease,border-color .15s ease,color .15s ease;
+  }
+  .btn-primary{background:var(--steel);color:#fff;border:1px solid var(--steel)}
+  .btn-primary:hover{background:var(--steel-lt);border-color:var(--steel-lt);color:#0a0f1a}
+  .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--hair)}
+  .btn-ghost:hover{border-color:var(--steel);color:var(--steel-lt)}
+  .cta-note{font-size:13.5px;color:var(--faint);margin:16px 0 0}
+
+  /* ---------- story block with portrait ---------- */
+  .story{display:grid;gap:36px;margin:32px 0 0;grid-template-columns:1fr;align-items:start}
+  @media(min-width:900px){.story{grid-template-columns:minmax(0,1fr) 360px;gap:56px}}
+  .story-copy > p:first-child{margin-top:0}
+  .story-copy p{max-width:62ch}
+  .portrait{margin:0}
+  .portrait img{
+    display:block;width:100%;height:auto;border-radius:10px;
+    border:1px solid var(--hair-soft);background:var(--panel);
+  }
+  .portrait figcaption{
+    margin:14px 0 0;font-family:"IBM Plex Mono",monospace;font-size:11px;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--faint);line-height:1.7;
+  }
+  .portrait figcaption b{display:block;color:var(--ink-2);font-weight:500}
+
+  /* ---------- stat band ---------- */
+  .stats{
+    margin:64px 0 0;display:grid;gap:1px;background:var(--hair-soft);
+    border-block:1px solid var(--hair-soft);grid-template-columns:1fr 1fr;
+  }
+  @media(min-width:860px){.stats{grid-template-columns:repeat(5,1fr)}}
+  .stat{background:var(--ground);padding:26px 22px}
+  .stat .n{
+    font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(23px,2.6vw,29px);line-height:1;
+    letter-spacing:-.03em;color:var(--ink);display:block;
+  }
+  .stat p{
+    margin:12px 0 0;font-family:"IBM Plex Mono",monospace;font-size:10.5px;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--faint);line-height:1.75;
+  }
+
+  /* ---------- pull quote ---------- */
+  .pull{margin:72px 0 0;padding:34px 0 34px 28px;border-left:3px solid var(--steel)}
+  .pull blockquote{
+    margin:0;font-family:Archivo,sans-serif;font-weight:700;
+    font-size:clamp(21px,3.1vw,30px);line-height:1.24;letter-spacing:-.02em;
+    color:var(--ink);max-width:30ch;text-wrap:balance;
+  }
+  .pull cite{
+    display:block;margin:20px 0 0;font-style:normal;
+    font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--muted);
+  }
+
+  /* ---------- boxed sections ---------- */
+  .box{
+    background:var(--panel);border:1px solid var(--hair-soft);
+    border-radius:10px;padding:40px 36px;
+  }
+  .box-quiet{background:var(--panel-2)}
+  .box-accent{
+    background:rgba(53,118,181,.10);border-color:rgba(53,118,181,.32);
+  }
+  @media(max-width:600px){.box{padding:26px 22px}}
+
+  /* ---------- price card ---------- */
+  .price{
+    margin:36px 0 0;background:var(--panel-2);border:1px solid var(--hair-soft);
+    border-top:3px solid var(--steel);border-radius:10px;
+    padding:32px 34px;display:flex;flex-wrap:wrap;gap:26px 40px;
+    justify-content:space-between;align-items:flex-end;
+  }
+  .price-main{display:flex;flex-wrap:wrap;align-items:baseline;gap:16px}
+  .price-fig{
+    font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(44px,7vw,64px);
+    line-height:1;letter-spacing:-.04em;color:var(--ink);font-variant-numeric:tabular-nums;
+  }
+  .price-for{
+    font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--muted);line-height:1.8;max-width:14ch;
+  }
+  .price-side{text-align:left}
+  @media(min-width:760px){.price-side{text-align:right}}
+  .price-side .sm{font-size:13.5px;color:var(--faint)}
+  .price-side .amt{
+    font-family:Archivo,sans-serif;font-weight:700;font-size:22px;
+    letter-spacing:-.02em;color:var(--steel-lt);margin:6px 0 0;
+  }
+  @media(max-width:600px){.price{padding:26px 22px}}
+
+  /* ---------- covered list ---------- */
+  .covers{list-style:none;margin:0;padding:0;display:grid;gap:0;grid-template-columns:1fr}
+  @media(min-width:820px){.covers{grid-template-columns:1fr 1fr;column-gap:52px}}
+  .covers li{
+    padding:18px 0;border-top:1px solid var(--hair-soft);
+    display:grid;grid-template-columns:9px 1fr;gap:16px;align-items:baseline;
+    font-size:15.5px;line-height:1.6;color:var(--ink-2);
+  }
+  .covers li::before{content:"";width:7px;height:7px;background:var(--steel);border-radius:2px;transform:translateY(-2px)}
+  .covers b{color:var(--ink);font-weight:600}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;gap:1px;margin:0;background:var(--hair-soft);
+    border:1px solid var(--hair-soft);border-radius:8px;overflow:hidden;grid-template-columns:1fr}
+  @media(min-width:700px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1000px){.steps{grid-template-columns:repeat(4,1fr)}}
+  .step{background:var(--panel);padding:24px 22px}
+  .step .label{display:block;color:var(--steel-lt);margin:0 0 12px}
+  .step h3{font-size:17px;margin:0 0 8px}
+  .step p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.58}
+
+  /* ---------- block spacing inside a section ---------- */
+  .stack{margin:56px 0 0}
+  /* full-column block: label above, grid spans the whole column */
+  .block > .label{display:block;margin:0 0 20px;color:var(--steel-lt)}
+  .stack-sm{margin:36px 0 0}
+
+  /* ---------- fit criteria (referrals) ---------- */
+  .fit{display:grid;gap:1px;margin:32px 0 0;background:var(--hair-soft);
+    border:1px solid var(--hair-soft);border-radius:8px;overflow:hidden;grid-template-columns:1fr}
+  @media(min-width:760px){.fit{grid-template-columns:repeat(3,1fr)}}
+  .fit-item{background:var(--panel-2);padding:22px 22px}
+  .fit-item h3{font-size:16.5px;margin:0 0 8px}
+  .fit-item p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.58}
+
+  .note{margin:0;font-size:15px;color:var(--muted);line-height:1.64;max-width:60ch}
+  .note b{color:var(--ink-2);font-weight:600}
+
+  /* ---------- final CTA ---------- */
+  .final{
+    margin:88px 0 96px;background:var(--panel);border:1px solid var(--hair-soft);
+    border-left:3px solid var(--steel);border-radius:10px;padding:44px 38px;
+  }
+  .contact{
+    display:grid;gap:24px 32px;margin:36px 0 0;padding:28px 0 0;
+    border-top:1px solid var(--hair-soft);grid-template-columns:1fr;
+  }
+  @media(min-width:640px){.contact{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:960px){.contact{grid-template-columns:repeat(4,1fr)}}
+  .contact .label{display:block;margin:0 0 8px}
+  .contact a,.contact span{
+    display:inline-block;padding:5px 0;
+    font-family:Archivo,sans-serif;font-weight:700;font-size:15px;
+    color:var(--ink);text-decoration:none;letter-spacing:-.01em;
+  }
+  .contact a:hover{color:var(--steel-lt)}
+  .byline{
+    margin:30px 0 0;padding:20px 0 0;border-top:1px solid var(--hair-soft);
+    font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--faint);line-height:1.9;
+  }
+  @media(max-width:600px){.final{padding:30px 22px}}
+
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+
+  /* ---------- fees page additions ---------- */
+  .status-pill{
+    display:inline-flex;align-items:center;gap:10px;margin:0 0 26px;
+    padding:9px 16px;border:1px solid rgba(192,57,43,.45);border-radius:999px;
+    background:rgba(192,57,43,.10);font-family:"IBM Plex Mono",monospace;
+    font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--iron-lt);
+  }
+  .status-pill .dot{width:8px;height:8px;border-radius:50%;background:var(--iron-lt);box-shadow:0 0 0 4px rgba(192,57,43,.18)}
+  .wait-form label{
+    display:block;margin:0 0 10px;font-family:"IBM Plex Mono",monospace;font-size:11px;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+  }
+  .wait-row{display:flex;flex-wrap:wrap;gap:12px}
+  .wait-row input{
+    flex:1 1 240px;min-width:0;padding:14px 16px;border-radius:6px;
+    background:var(--ground);border:1px solid var(--hair);color:var(--ink);
+    font-family:"IBM Plex Sans",sans-serif;font-size:15.5px;
+  }
+  .wait-row input:focus{outline:none;border-color:var(--steel-lt);box-shadow:0 0 0 3px rgba(53,118,181,.25)}
+  .wait-row .btn{white-space:nowrap}
+</style>
+<style>.r1-header{background:#10151e;color:#fff;position:relative;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px max(5%,20px);border-bottom:1px solid #343b4b}.r1-header a{color:#fff;text-decoration:none;font:600 14px/1.5 Inter,Arial,sans-serif}.r1-header .r1-brand{font-size:20px;letter-spacing:2px;white-space:nowrap}.r1-brand span{color:#90adff}.r1-header nav{display:flex;gap:20px;flex-wrap:wrap;justify-content:flex-end}.r1-footer{background:#10151e;color:#dce4f4;padding:36px 6%;font:14px/1.7 Inter,Arial,sans-serif}.r1-footer a{color:#a8c3ff;margin-right:18px}.r1-footer p{color:#dce4f4;margin:10px 0}.r1-header+main{min-height:70vh}@media(max-width:760px){.r1-header{display:block}.r1-header nav{justify-content:flex-start;gap:12px 18px;margin-top:18px}.r1-header nav a{font-size:13px}}:target{scroll-margin-top:20px}</style><link rel="stylesheet" href="/assets/site-header-v1.css"><script src="/assets/site-header-v1.js" defer></script></head>
+<body>
+
+<header id="ime-site-header"><a class="ime-logo" href="/" aria-label="IronMind Elite home"><img src="/ironmind-elite-logo.jpeg" alt="IronMind Elite" width="200" height="110"></a><nav class="ime-nav" aria-label="Main navigation"><details class="ime-about"><summary>About <span class="ime-chevron" aria-hidden="true">▾</span></summary><div class="ime-about-links"><a href="/#kenny" aria-label="Meet Kenny">Meet Kenny</a><a href="/speaking/" aria-label="Speaking Engagements">Speaking Engagements</a><a href="/certification/" aria-label="Trainer Certification">Trainer Certification</a></div></details><a class="ime-login" href="/login/">Log In</a></nav></header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="label">Fees</span>
+      <span class="sep">/</span>
+      <span class="label">IronMind Elite for Executives</span>
+      <span class="sep">/</span>
+      <span class="label">Confidential</span>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <h1>One engagement. One fee. Stated up front.</h1>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <div class="status-pill" role="status">
+          <span class="dot" aria-hidden="true"></span>
+          Roster full &middot; No seats currently available
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#waitlist">Join the Executive Coaching Waitlist &rarr;</a>
+          <a class="btn btn-ghost" href="mailto:kenny@ironmindadvisors.com">Email Kenny directly</a>
+        </div>
+        <p class="cta-note">Seats open only when my time allows. The waiting list is first-come, first-served.</p>
+      </div>
+      <div>
+        <p class="lede">
+          You already know what a coach who hedges on price is telling you. So here it is, in plain
+          language: <b>IronMind Elite for Executives is a $75,000 retainer.</b> It is the only
+          executive engagement I offer and the only fee published for executive coaching.
+        </p>
+        <p class="lede">
+          This is not the program I run for student athletes and young professionals. This is for the
+          CEOs, founders and operators who need me at their service, full time. And right now, no seats
+          are open: my time is committed to teams and projects I have chosen to put first.
+        </p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 01 — THE FEE ============ -->
+<section id="fee">
+  <div class="wrap">
+    <span class="label">01 &mdash; The fee</span>
+    <h2 style="max-width:26ch">IronMind Elite for Executives</h2>
+
+    <div class="price">
+      <div class="price-main">
+        <span class="price-fig">$75,000</span>
+        <span class="price-for" style="max-width:22ch">Annual retainer<br>One executive <span class="price-for">Annual retainer &middot; one executive</span>middot; one year</span>
+      </div>
+      <div class="price-side">
+        <p class="sm" style="margin:0">Availability</p>
+        <p class="amt" style="margin:6px 0 0;color:var(--iron-lt)">0 of 10 seats open</p>
+        <p class="sm" style="margin:4px 0 0">Waiting list open below</p>
+      </div>
+    </div>
+
+    <p class="note" style="margin-top:28px">
+      The number is not a negotiating position, and it is not a starting point. Below it, this level of
+      service does not make sense for me to deliver &mdash; <b>one executive, one year, full access</b> is
+      the only way I know how to do this work properly, and the only way I will.
+    </p>
+  </div>
+</section>
+
+<!-- ============ 02 — WHAT THE RETAINER COVERS ============ -->
+<section id="covers">
+  <div class="wrap">
+    <span class="label">02 &mdash; What the retainer covers</span>
+    <h2 style="max-width:28ch">At your service. Not on a schedule.</h2>
+
+    <div class="stack block">
+      <span class="label" style="color:var(--steel-lt)">Access</span>
+      <ul class="covers">
+        <li><span><b>Full-time, direct access to Kenny.</b> Not an associate coach, not a team, not a portal. One number, one person, every time.</span></li>
+        <li><span><b>Priority response, seven days a week.</b> Text or call. When the moment arrives at 6 a.m. on a Tuesday, you are not waiting for Thursday.</span></li>
+        <li><span><b>Same-day emergency sessions.</b> A board revolt, a termination, a diagnosis, a resignation you didn&rsquo;t see coming. I clear the calendar.</span></li>
+        <li><span><b>Weekly 60-minute working session.</b> The IronMind Method &mdash; diagnostic, plan, execution, recalibration &mdash; run for a full year, not a weekend.</span></li>
+        <li><span><b>Monthly half-day deep dive.</b> In person in Jacksonville Beach, at your office, or wherever you are. Travel included within the continental U.S.</span></li>
+        <li><span><b>Quarterly off-site.</b> One full day, one-on-one, off the grid. Where the year actually gets decided.</span></li>
+      </ul>
+    </div>
+
+    <div class="stack block">
+      <span class="label" style="color:var(--steel-lt)">Measurement</span>
+      <ul class="covers">
+        <li><span><b>Identity Gain OS&trade; baseline and quarterly re-score.</b> Your standing across all eight domains, so the work is tracked against a number and not a feeling.</span></li>
+        <li><span><b>Transition Readiness Score&trade;, executive edition.</b> Run before any role change, exit, acquisition or succession event.</span></li>
+        <li><span><b>Confidential 360.</b> Structured interviews with the people who see you most &mdash; spouse, chief of staff, board chair &mdash; reported only to you.</span></li>
+        <li><span><b>Written executive report, twice a year.</b> Where you were, where you are, what I see coming. Eyes only.</span></li>
+      </ul>
+    </div>
+
+    <div class="stack block">
+      <span class="label" style="color:var(--steel-lt)">Scope</span>
+      <ul class="covers">
+        <li><span><b>The decisions that don&rsquo;t fit on an agenda.</b> Succession, exit, a hostile board, a co-founder who has to go, the offer you shouldn&rsquo;t take.</span></li>
+        <li><span><b>Pre-brief and debrief for every high-stakes room.</b> Board meetings, earnings, investor pitches, all-hands, the hard conversation with your number two.</span></li>
+        <li><span><b>Performance under physical load.</b> Sleep, training, travel and recovery, built the way an endurance athlete builds a season &mdash; because the body carries the decision.</span></li>
+        <li><span><b>The Superman cape, off.</b> The private work: burnout, identity, the gap between the person in the meeting and the person who drives home. Backed by clinical mental health training, delivered by someone who has lived it.</span></li>
+        <li><span><b>Family and home front.</b> Spouse and partner sessions on request. The executive doesn&rsquo;t come apart in the office first.</span></li>
+        <li><span><b>Leadership team access.</b> Up to four sessions a year with your direct reports or executive team, at your discretion.</span></li>
+      </ul>
+    </div>
+
+    <div class="stack block">
+      <span class="label" style="color:var(--steel-lt)">Network and discretion</span>
+      <ul class="covers">
+        <li><span><b>My network, on call.</b> Twenty-seven years of operators, investors, physicians, attorneys and fellow executives. Introductions made personally, never in bulk.</span></li>
+        <li><span><b>Privileged by design.</b> Your name appears nowhere. Not in a case study, a testimonial, a slide or a dinner story.</span></li>
+        <li><span><b>Signed NDA before the first session.</b> Standard with every executive engagement.</span></li>
+        <li><span><b>Keynote or leadership session for your organization.</b> One per year, included. <em>Grace in the Mirror</em> or a session built for your team.</span></li>
+        <li><span><b>Annual renewal, by mutual decision.</b> No auto-renew. At month eleven we decide together whether year two should exist.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 — WHY THIS NUMBER ============ -->
+<section id="why">
+  <div class="wrap">
+    <span class="label">03 &mdash; Why this number</span>
+    <h2 style="max-width:28ch">Because my time is the product, and there is only one of me.</h2>
+
+    <div class="split stack-sm">
+      <div class="split-head">
+        <p class="note">
+          Most executive coaching is priced to fill a calendar. This is priced to protect one &mdash; mine.
+        </p>
+      </div>
+      <div class="split-body">
+        <p>
+          I spent 27 years as a senior executive before I ever coached anyone. I know what it costs a
+          company when the person everyone relies on quietly comes apart &mdash; and I know what it costs
+          that person. The leaders who come to me are not shopping. They are in a season where the
+          outcome matters more than the invoice.
+        </p>
+        <p>
+          Done properly, this is not a weekly call. It is a team built around one person, on call for a
+          year, through the hardest decisions that person will make. That is demanding work, and I do not
+          take it on lightly. Every hour I give an executive is an hour I am not giving a locker room or
+          one of the other projects I am building. So the fee does two jobs. It makes a year of my undivided attention
+          worth more to me than the work I would otherwise be doing, and it filters for the executives who
+          are all in. <strong>I will not take this work on for less, and I would rather leave a seat empty
+          than discount it.</strong> If you are window-shopping, this isn&rsquo;t the page for you. If you
+          are the one everyone relies on and you have run out of people to call, it is.
+        </p>
+      </div>
+    </div>
+
+    <div class="pull">
+      <blockquote>I looked unstoppable. I was falling apart. Nobody reached me. I built this so someone reaches you.</blockquote>
+      <cite>Kenny Stoddart &middot; Founder, IronMind Elite</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 — WAITING LIST ============ -->
+<section id="waitlist">
+  <div class="wrap">
+    <span class="label">04 &mdash; Waiting list</span>
+    <h2 style="max-width:26ch">No seats are open right now.</h2>
+
+    <div class="box box-accent stack-sm">
+      <div class="split">
+        <div class="split-head">
+          <span class="label" style="color:var(--steel-lt)">How it works</span>
+          <p class="note" style="margin-top:12px">
+            I’ll reply personally within 24 hours. When a seat opens, I contact people on the waitlist in the order they joined.
+          </p>
+        </div>
+        <div class="split-body">
+          <form action='/executive-coaching/thanks/' class='wait-form' method='POST' name='executive-waitlist' data-netlify="true">
+            <input type="hidden" name="form-name" value="executive-waitlist" />
+            <p style="display:none;"><label>Leave this empty: <input name="bot-field" /></label></p>
+            <label for="wl-email">Your email address</label>
+            <div class="wait-row">
+              <input type="email" id="wl-email" name="email" required autocomplete="email" placeholder="you@company.com" />
+              <button type="submit" class="btn btn-primary">Join the Executive Coaching Waitlist &rarr;</button>
+            </div>
+            <p class="cta-note" style="margin-top:14px">One email when a seat opens. Nothing else. Confidential.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="box stack">
+      <span class="label" style="color:var(--steel-lt)">Looking for something else?</span>
+      <p class="note" style="max-width:none;margin-top:12px">
+        This page covers the executive retainer only. Student athletes, new graduates and young
+        professionals are served under <a href="/young-professionals/">IronMind Elite for Young Professionals</a>
+        and <a href="/#athletes">The Athlete Check</a>, which are built and priced very differently.
+        Speaking engagements are quoted per event on the <a href="/speaking/">Speaker</a> page.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="final">
+      <div class="split">
+        <div class="split-head">
+          <span class="label" style="color:var(--steel-lt)">Let&rsquo;s talk</span>
+          <h2>If the number didn&rsquo;t stop you, get your name on the list.</h2>
+        </div>
+        <div class="split-body">
+          <p>
+            When a seat opens, the first step is a conversation with Kenny &mdash; forty-five minutes, free,
+            confidential. No engagement begins unless we both think it should.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#waitlist">Join the Executive Coaching Waitlist &rarr;</a>
+            <a class="btn btn-ghost" href="tel:+14048311961">Call 404-831-1961</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact">
+        <div>
+          <span class="label">Email</span>
+          <a href="mailto:kenny@ironmindadvisors.com">kenny@ironmindadvisors.com</a>
+        </div>
+        <div>
+          <span class="label">Phone</span>
+          <a href="tel:+14048311961">404-831-1961</a>
+        </div>
+        <div>
+          <span class="label">Web</span>
+          <a href="/">ironmindelite.com</a>
+        </div>
+        <div>
+          <span class="label">Based in</span>
+          <span>Jacksonville Beach, FL</span>
+        </div>
+      </div>
+
+      <p class="byline">
+        &mdash; Kenny Stoddart &middot; Founder &amp; CEO, IronMind Elite &middot; Fees current as of November 2026 and subject to change without notice
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="r1-footer"><p><strong>IronMind Elite</strong> · Coaching, mental strength and performance with Kenny Stoddart.</p><p><a href="/speaking/">Speaking</a><a href="/executive-coaching/">Executive Coaching</a><a href="/young-professionals/">Young Professionals</a><a href="/parents">For Parents</a><a href="/contact/">Contact</a></p><p>IronMind Elite is an IronMind Advisors company. <a href="https://www.ironmindadvisors.com/about">About the parent company</a></p><p><a href="https://www.ironmindadvisors.com/privacy">Privacy</a><a href="https://www.ironmindadvisors.com/terms">Terms</a>© 2026 IronMind Elite.</p></footer>
+
+<script>
+  (function () {
+    const toggle = document.getElementById('navToggle');
+    const menu = document.getElementById('mobileMenu');
+    if (!toggle || !menu) return;
+    function setOpen(open) {
+      menu.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    toggle.addEventListener('click', () => setOpen(!menu.classList.contains('open')));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 800) setOpen(false); });
+  })();
+</script>
+
+<!-- Tracking tag. Privacy policy: https://tag.brandcdn.com/privacy -->
+<script type="text/javascript" src="https://tag.brandcdn.com/autoscript/ironmindadvisors_vgxsuk0wntzwwgm9/IronMind_Advisors.js"></script></body>
+</html>

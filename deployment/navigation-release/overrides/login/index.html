@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log In | IronMind Elite</title>
+<style>
+:root { color-scheme:dark; }
+body { margin:0; background:#101512; color:#f5f7ee; font:1rem/1.6 system-ui,sans-serif; }
+header,main { width:min(58rem,calc(100% - 2.5rem)); margin:auto; }
+header { padding:1.25rem 0; border-bottom:1px solid #36463b; }
+header a { color:#d3f780; font-weight:800; letter-spacing:.12em; text-decoration:none; }
+main { padding:clamp(2.5rem,8vw,6rem) 0; }
+h1 { font-size:clamp(2.75rem,7vw,5rem); line-height:1; margin:0 0 1rem; letter-spacing:-.06em; }
+p { color:#c2cfc3; }
+.choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap:1rem; margin-top:2rem; }
+section { padding:1.5rem; background:#19221b; border:1px solid #36463b; border-radius:.65rem; }
+h2 { margin:0; }
+.action { display:inline-block; margin-top:.5rem; padding:.55rem 1rem; border-radius:.3rem; background:#d3f780; color:#101512; font-weight:750; text-decoration:none; }
+a:focus-visible { outline:2px solid white; outline-offset:4px; }
+.status { font-size:.9rem; }
+</style>
+<link rel="stylesheet" href="/assets/site-header-v1.css"><script src="/assets/site-header-v1.js" defer></script></head>
+<body>
+<header id="ime-site-header"><a class="ime-logo" href="/" aria-label="IronMind Elite home"><img src="/ironmind-elite-logo.jpeg" alt="IronMind Elite" width="200" height="110"></a><nav class="ime-nav" aria-label="Main navigation"><details class="ime-about"><summary>About <span class="ime-chevron" aria-hidden="true">▾</span></summary><div class="ime-about-links"><a href="/#kenny" aria-label="Meet Kenny">Meet Kenny</a><a href="/speaking/" aria-label="Speaking Engagements">Speaking Engagements</a><a href="/certification/" aria-label="Trainer Certification">Trainer Certification</a></div></details><a class="ime-login" href="/login/">Log In</a></nav></header>
+<main>
+<h1>Log in</h1>
+<p>Choose your IronMind Elite program.</p>
+<div class="choices">
+<section aria-labelledby="student">
+<h2 id="student">Student Login</h2>
+<p>For participants in the IronMind Elite student-athlete course.</p>
+<a class="action" href="https://course.ironmindelite.com/">Student Login</a><p>New student? <a href="/student-course/">Explore the eight-week course · $50</a></p>
+</section>
+<section aria-labelledby="trainer">
+<h2 id="trainer">Trainer Login</h2>
+<p>For candidates in the IronMind Elite Certified Performance Coaching Program.</p>
+<a class="action" href="/trainer-login/">Trainer Login</a>
+</section>
+</div>
+</main>
+</body>
+</html>

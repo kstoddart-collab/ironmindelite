@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trainer Login | IronMind Elite</title>
+<style>
+:root { color-scheme:dark; }
+body { margin:0; background:#101512; color:#f5f7ee; font:1rem/1.6 system-ui,sans-serif; }
+header,main { width:min(58rem,calc(100% - 2.5rem)); margin:auto; }
+header { padding:1.25rem 0; border-bottom:1px solid #36463b; }
+header a { color:#d3f780; font-weight:800; letter-spacing:.12em; text-decoration:none; }
+main { padding:clamp(2.5rem,8vw,6rem) 0; }
+h1 { font-size:clamp(2.75rem,7vw,5rem); line-height:1; margin:0 0 1rem; letter-spacing:-.06em; }
+p { color:#c2cfc3; }
+.choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap:1rem; margin-top:2rem; }
+section { padding:1.5rem; background:#19221b; border:1px solid #36463b; border-radius:.65rem; }
+h2 { margin:0; }
+.action { display:inline-block; margin-top:.5rem; padding:.55rem 1rem; border-radius:.3rem; background:#d3f780; color:#101512; font-weight:750; text-decoration:none; }
+a:focus-visible { outline:2px solid white; outline-offset:4px; }
+.status { font-size:.9rem; }
+</style>
+<link rel="stylesheet" href="/assets/site-header-v1.css"><script src="/assets/site-header-v1.js" defer></script></head>
+<body>
+<header id="ime-site-header"><a class="ime-logo" href="/" aria-label="IronMind Elite home"><img src="/ironmind-elite-logo.jpeg" alt="IronMind Elite" width="200" height="110"></a><nav class="ime-nav" aria-label="Main navigation"><details class="ime-about"><summary>About <span class="ime-chevron" aria-hidden="true">▾</span></summary><div class="ime-about-links"><a href="/#kenny" aria-label="Meet Kenny">Meet Kenny</a><a href="/speaking/" aria-label="Speaking Engagements">Speaking Engagements</a><a href="/certification/" aria-label="Trainer Certification">Trainer Certification</a></div></details><a class="ime-login" href="/login/">Log In</a></nav></header>
+<main>
+<h1>Trainer Login</h1>
+<img src="/trainer-login/certified-trainer.png" alt="IronMind Elite Certified Trainer" width="1280" height="1280" style="display:block;width:min(100%,340px);height:auto;margin:1.5rem auto;">
+<section aria-label="About the certification program">
+<p>The <strong>IronMind Elite Coaching Certification Program</strong> is a 12-week journey that prepares coaches to help student-athletes and emerging leaders build confidence, resilience, grit, leadership, and identity beyond performance.</p>
+<p>Through <strong>Learn It. Live It. Coach It.</strong>, candidates study the IronMind methodology, apply its principles personally, and practice coaching others. Certification is earned through demonstrated coaching ability, a personal resilience or leadership story, a portfolio, and review by the IronMind leadership team.</p>
+<p>Graduates earn the responsibility to carry the IronMind standard into their schools, teams, organizations, and communities.</p>
+</section>
+
+<p>Sign in with your invited account to access the certification course.</p>
+<button class="action" id="signin" disabled>Sign in</button>
+<button class="action" id="signout" hidden>Sign out</button>
+<p id="status" role="status"></p>
+<p><a href="/login/" style="color:#d3f780">Back to program logins</a></p>
+</main>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+const signIn = document.querySelector('#signin');
+const signOut = document.querySelector('#signout');
+const status = document.querySelector('#status');
+const identity = window.netlifyIdentity;
+
+async function openCourse(user) {
+  if (!user) return;
+  signOut.hidden = false;
+  try {
+    const token = await user.jwt(true);
+    await user.getUserData();
+    const claims = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0))));
+    if (!claims.app_metadata?.roles?.includes('trainer')) {
+      status.textContent = 'Your account is signed in. Trainer access is pending.';
+      return;
+    }
+    document.cookie = 'nf_jwt=' + token + '; Path=/; Max-Age=' + Math.max(0, claims.exp - Math.floor(Date.now()/1000)) + '; Secure; SameSite=Lax';
+    const response = await fetch('/trainer-course/preface.html', {cache:'no-store'});
+    if (!response.ok || response.redirected) {
+      // Netlify pretty URLs may redirect .html requests before serving the page.
+      const pretty = await fetch('/trainer-course/preface', {cache:'no-store'});
+      if (!pretty.ok || new URL(pretty.url).pathname.startsWith('/trainer-login')) throw new Error('Access unavailable');
+    }
+    location.assign('/trainer-course/');
+  } catch {
+    status.textContent = 'Trainer access could not be verified. Please sign out and sign in again.';
+  }
+}
+if (identity) {
+  identity.on('init', openCourse);
+  identity.on('login', openCourse);
+  identity.on('logout', () => {
+    document.cookie = 'nf_jwt=; Path=/; Max-Age=0; Secure; SameSite=Lax';
+    location.reload();
+  });
+  signIn.disabled = false;
+  signIn.onclick = () => identity.open('login');
+  signOut.onclick = () => identity.logout();
+} else {
+  status.textContent = 'Sign-in is temporarily unavailable. Please reload the page.';
+}
+</script>
+</body></html>

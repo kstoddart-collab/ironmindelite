@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request an Invitation | IronMind Elite Certification</title>
+<style>
+:root { color-scheme:dark; --ink:#f5f7ee; --muted:#c2cfc3; --accent:#d3f780; --line:#36463b; }
+* { box-sizing:border-box; }
+body { margin:0; background:#101512; color:var(--ink); font:1.125rem/1.7 system-ui,sans-serif; }
+header, main, footer { width:min(100% - 2.5rem, 70rem); margin-inline:auto; }
+header { padding:1.2rem 0; border-bottom:1px solid var(--line); font-size:.82rem; font-weight:800; letter-spacing:.15em; }
+header span, .label { color:var(--accent); }
+main { padding:clamp(2.5rem,8vw,6rem) 0 4rem; }
+.hero { padding-bottom:2rem; border-bottom:1px solid var(--line); }
+.program { margin:0; color:var(--muted); font-size:.95rem; }
+.label { margin:2rem 0 .4rem; text-transform:uppercase; font-size:.8rem; font-weight:750; letter-spacing:.16em; }
+h1 { margin:0; font-size:clamp(2.6rem,7.5vw,6rem); line-height:1.02; letter-spacing:-.065em; text-wrap:balance; }
+article { max-width:64ch; padding-top:1.4rem; }
+article p { margin:0 0 1.05em; }
+.emphasis { color:var(--accent); font-size:1.22em; line-height:1.4; font-weight:720; margin-top:1.4em; }
+.signature { margin-top:2rem; color:var(--muted); }
+footer { border-top:1px solid var(--line); padding:1.2rem 0; color:var(--muted); font-size:.9rem; }
+@media print { :root { color-scheme:light; --ink:#111; --muted:#333; --accent:#263e18; --line:#aaa; } body { background:white; } main { padding:1rem 0; } h1 { font-size:32pt; } p { orphans:3; widows:3; } }
+a{color:var(--accent)} nav{margin-top:2rem} h2{margin-top:2rem;line-height:1.2} strong{color:var(--accent)} hr{border:0;border-top:1px solid var(--line);margin:2rem 0}.modules{list-style:none;padding:0}.modules li{padding:1rem 0;border-bottom:1px solid var(--line)}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.cta{display:inline-block;background:var(--accent);color:#101512;padding:.75rem 1.1rem;border-radius:.35rem;font-weight:750;text-decoration:none;margin:.5rem 0}.public-nav{display:flex;gap:1.5rem;padding:1rem 0}h2{margin-top:2.5rem}h3{margin-top:1.5rem}article{max-width:68ch}details{padding:1rem 0;border-bottom:1px solid var(--line)}form{max-width:42rem}label{display:block;font-weight:650;margin:1.4rem 0 .35rem}input,textarea{display:block;width:100%;font:inherit;color:var(--ink);background:#172019;border:1px solid #718077;border-radius:.35rem;padding:.7rem}input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:2px}textarea{min-height:9rem;resize:vertical}.help{font-size:.95rem;color:var(--muted)}button.cta{font:inherit;border:0;cursor:pointer}.trap{display:none}h1{font-size:clamp(2.6rem,6vw,4.8rem)}
+</style>
+<link rel="stylesheet" href="/assets/site-header-v1.css"><script src="/assets/site-header-v1.js" defer></script></head>
+<body>
+<header id="ime-site-header"><a class="ime-logo" href="/" aria-label="IronMind Elite home"><img src="/ironmind-elite-logo.jpeg" alt="IronMind Elite" width="200" height="110"></a><nav class="ime-nav" aria-label="Main navigation"><details class="ime-about"><summary>About <span class="ime-chevron" aria-hidden="true">▾</span></summary><div class="ime-about-links"><a href="/#kenny" aria-label="Meet Kenny">Meet Kenny</a><a href="/speaking/" aria-label="Speaking Engagements">Speaking Engagements</a><a href="/certification/" aria-label="Trainer Certification">Trainer Certification</a></div></details><a class="ime-login" href="/login/">Log In</a></nav></header>
+<main><img src="/trainer-login/certified-trainer.png" alt="IronMind Elite Certified Trainer" width="1280" height="1280" style="display:block;width:min(100%,220px);height:auto;margin:0 0 2rem;"><p class="program">IronMind Elite Coaching Certification Program</p>
+<h1>Request an Invitation</h1>
+<article><p>Tell us about your background, the people you hope to coach, and what draws you to this work.</p><p>Your request will be reviewed by the IronMind Elite team. Submitting this form does not grant course access or guarantee admission.</p></article>
+<form action='/certification/request-received/' method='POST' name='certification-invitation' data-netlify="true">
+<input type="hidden" name="form-name" value="certification-invitation">
+<p class="trap"><label>Leave this field blank<input name="website" tabindex="-1" autocomplete="off"></label></p>
+<p class="help">All fields are required except community or organization.</p>
+<label for="name">Full name</label><input id="name" name="name" autocomplete="name" maxlength="150" required>
+<label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+<label for="community">Community or organization <span class="help">(optional)</span></label><input id="community" name="community" maxlength="250">
+<label for="background">Tell us about your background</label><p class="help" id="background-help">Share relevant work, coaching, mentoring, volunteer, or life experience.</p><textarea id="background" name="background" aria-describedby="background-help" maxlength="5000" required></textarea>
+<label for="audience">Who do you want to coach?</label><p class="help" id="audience-help">For example: teens, student-athletes, college students, young professionals, or emerging leaders. Tell us where you hope to serve.</p><textarea id="audience" name="who-you-want-to-coach" aria-describedby="audience-help" maxlength="5000" required></textarea>
+<label for="motivation">Why do you want to become an IronMind Elite Certified Trainer?</label><p class="help" id="motivation-help">What draws you to the mission, and what impact do you hope to make?</p><textarea id="motivation" name="why-certification" aria-describedby="motivation-help" maxlength="5000" required></textarea>
+<p class="help">We’ll use your answers and email address to review your request and contact you about the program. Please leave out private details about anyone you have coached or mentored.</p>
+<button class="cta" type="submit">Submit Invitation Request</button>
+<p><a href="/certification/">Back to the certification program</a></p>
+</form></main><footer>IronMind Elite · <a href="/certification/">Explore the certification program</a> · <a href="/trainer-login/">Trainer Login</a></footer></body></html>

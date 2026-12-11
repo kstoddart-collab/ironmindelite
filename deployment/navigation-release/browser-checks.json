@@ -1,0 +1,196 @@
+{
+  "desktop": [
+    {
+      "aboutLeftOfLogin": true,
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/apply/"
+    },
+    {
+      "aboutLeftOfLogin": true,
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/parents"
+    },
+    {
+      "aboutLeftOfLogin": true,
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/certification/"
+    },
+    {
+      "aboutLeftOfLogin": true,
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/gift/"
+    },
+    {
+      "aboutLeftOfLogin": true,
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/elite-score/"
+    },
+    {
+      "aboutLeftOfLogin": true,
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/parent-athlete-check/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/student-course/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/trainer-login/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/trainer-login/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/trainer-login/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/contact/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/athlete-advocates/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/bacher/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/teams/performance-blueprint/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/quizzes/privacy/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/quizzes/citadel/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/leadership-review/"
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "header": true,
+      "headerOverflow": false,
+      "height": 120,
+      "path": "/executive-coaching/"
+    }
+  ],
+  "mobile": [
+    {
+      "blue": "rgb(40, 85, 232)",
+      "headerOverflow": false,
+      "links": 3,
+      "menuWithinViewport": true,
+      "path": "/",
+      "width": 320
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "headerOverflow": false,
+      "links": 3,
+      "menuWithinViewport": true,
+      "path": "/parents",
+      "width": 320
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "headerOverflow": false,
+      "links": 3,
+      "menuWithinViewport": true,
+      "path": "/apply/",
+      "width": 320
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "headerOverflow": false,
+      "links": 3,
+      "menuWithinViewport": true,
+      "path": "/speaking/",
+      "width": 320
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "headerOverflow": false,
+      "links": 3,
+      "menuWithinViewport": true,
+      "path": "/gift/",
+      "width": 320
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "headerOverflow": false,
+      "links": 3,
+      "menuWithinViewport": true,
+      "path": "/athlete-advocates/",
+      "width": 320
+    },
+    {
+      "blue": "rgb(40, 85, 232)",
+      "headerOverflow": false,
+      "links": 3,
+      "menuWithinViewport": true,
+      "path": "/certification/",
+      "width": 320
+    }
+  ],
+  "keyboard": "Tab into dropdown retains focus; Escape closes and restores summary; Enter opens",
+  "links": "Speaking, certification, Meet Kenny and login destinations verified"
+}
