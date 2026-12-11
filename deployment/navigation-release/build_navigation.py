@@ -1,7 +1,7 @@
 from pathlib import Path
 import re,json,sys
 base=Path(sys.argv[1]);out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
-header='''<header id="ime-site-header"><a class="ime-logo" href="/" aria-label="IronMind Elite home"><img src="/ironmind-elite-logo.jpeg" alt="IronMind Elite" width="200" height="110"></a><nav class="ime-nav" aria-label="Main navigation"><details class="ime-about"><summary>About <span class="ime-chevron" aria-hidden="true">▾</span></summary><div class="ime-about-links"><a href="/#kenny" aria-label="Meet Kenny">Meet Kenny</a><a href="/speaking/" aria-label="Speaking Engagements">Speaking Engagements</a><a href="/certification/" aria-label="Trainer Certification">Trainer Certification</a></div></details><a class="ime-login" href="/login/">Log In</a></nav></header>'''
+header='''<header id="ime-site-header"><a class="ime-logo" href="/" aria-label="IronMind Elite home"><img src="/ironmind-elite-logo.jpeg" alt="IronMind Elite" width="200" height="110"></a><nav class="ime-nav" aria-label="Main navigation"><details class="ime-about"><summary>About <span class="ime-chevron" aria-hidden="true">▾</span></summary><div class="ime-about-links"><a href="/#kenny" aria-label="Meet Kenny">Meet Kenny</a><a href="/speaking/" aria-label="Speaking Engagements">Speaking Engagements</a><a href="/certification/" aria-label="Trainer Certification">Trainer Certification</a><a href="https://podcast.ironmindelite.com/#about" aria-label="Podcast">Podcast</a></div></details><a class="ime-login" href="/login/">Log In</a></nav></header>'''
 assets='<link rel="stylesheet" href="/assets/site-header-v1.css"><script src="/assets/site-header-v1.js" defer></script>'
 report=[]
 for p in sorted(base.rglob('*.html')):
