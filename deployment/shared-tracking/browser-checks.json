@@ -1,0 +1,66 @@
+[
+  {
+    "bodyExists": true,
+    "gtm": 1,
+    "path": "/",
+    "tv": 1,
+    "tvPixelScript": true,
+    "tvPixels": 2
+  },
+  {
+    "bodyExists": true,
+    "gtm": 1,
+    "path": "/contact/",
+    "tv": 1,
+    "tvPixelScript": true,
+    "tvPixels": 2
+  },
+  {
+    "bodyExists": true,
+    "gtm": 1,
+    "path": "/apply/",
+    "tv": 1,
+    "tvPixelScript": true,
+    "tvPixels": 2
+  },
+  {
+    "bodyExists": true,
+    "gtm": 1,
+    "path": "/parents",
+    "tv": 1,
+    "tvPixelScript": true,
+    "tvPixels": 2
+  },
+  {
+    "bodyExists": true,
+    "gtm": 1,
+    "path": "/student-athletes/",
+    "tv": 1,
+    "tvPixelScript": true,
+    "tvPixels": 2
+  },
+  {
+    "bodyExists": true,
+    "gtm": 1,
+    "path": "/student-course/",
+    "tv": 1,
+    "tvPixelScript": true,
+    "tvPixels": 2
+  },
+  {
+    "bodyExists": true,
+    "gtm": 1,
+    "path": "/certification/",
+    "tv": 1,
+    "tvPixelScript": true,
+    "tvPixels": 2
+  },
+  {
+    "bodyExists": true,
+    "gtm": 1,
+    "path": "/speaking/",
+    "tv": 1,
+    "tvPixelScript": true,
+    "tvPixels": 2
+  }
+]

@@ -13,3 +13,7 @@ Validation: JavaScript syntax checks; full deployment manifest comparison with n
 ## Podcast menu addition
 
 Added Podcast as the fourth About dropdown link on all 59 pages: `https://podcast.ironmindelite.com/#about`. Verified destination navigation in the browser and four-link dropdown bounds at 320px. This is a link-only update; existing page content, form fields, functions, header assets and login destination are preserved.
+
+## Shared tracking update — December 11, 2026
+
+The cumulative override now includes all 63 HTML pages, including the four legacy redirects. Both GTM-NJPP38RN (head loader plus body fallback) and the exact TV tracking script from the Advisors homepage are installed once per page. Run `deployment/shared-tracking/install_tracking.py` on every complete HTML build before deployment, including new pages. This step follows header generation.
